@@ -1,0 +1,3 @@
+﻿  Source.cpp
+C:\Users\K.P._M\Visual Studio\C++\workSpace\workSpace\Source.cpp(29,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  workSpace.vcxproj -> C:\Users\K.P._M\Visual Studio\C++\workSpace\x64\Debug\workSpace.exe
